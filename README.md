@@ -18,7 +18,6 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 ## Em números (2026)
 
-- 3 MVPs construídos em 20 dias de trabalho intensivo
 - CactivIA: Etapa 2 em conclusão, com meta de demonstração em 15/12/2026
 - Avalia.AI: em homologação de pagamentos
 - TratoFeito: MVP pronto para homologação
