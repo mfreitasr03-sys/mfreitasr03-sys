@@ -4,11 +4,13 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 ## O que estou construindo
 
-**CactivIA** — Revenue Recovery Intelligence: identifica oportunidades paradas no CRM, reconstrói o contexto de cada relacionamento e retoma a conversa com agentes de IA. O vendedor assume para converter. (antes chamada retorna)
+**CactivIA** — Revenue Recovery Intelligence: identifica oportunidades paradas no CRM, reconstrói o contexto de cada relacionamento e aborda o lead com agentes de IA, qualificando o interesse. O vendedor assume para converter. **Go-live agendado para 15/12/2026.**
 
-**Avalia.AI** — Gestão de reputação e avaliações no Google via WhatsApp para negócios locais.
+**Avalia.AI** — Gestão de reputação e avaliações no Google via WhatsApp para negócios locais. **No ar em produção, em fase de POC com cliente.**
 
-**TratoFeito** — Marketplace automotivo B2B2C: app do comprador + cockpit do lojista + painel da plataforma. (idealizado em maio de 2026 — rascunhos e proposta de negócio; desenvolvimento no GitHub desde novembro de 2026)
+**TratoFeito** — Marketplace automotivo B2B2C: app do comprador + cockpit do lojista + painel da plataforma. **Em produção, com 4 lojas usando e pagando.** (idealizado em maio de 2026 — rascunhos e proposta de negócio; desenvolvimento no GitHub desde novembro de 2026)
+
+**Vasco365** — Portal independente de notícias, vídeos e redes do Vasco da Gama, no ar em vasco365.vercel.app: feed com ingestão a cada 10 minutos, matéria completa e aba de vídeos.
 
 ## Como trabalho
 
@@ -18,6 +20,7 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 ## Em números (2026)
 
-- CactivIA: Etapa 2 em conclusão, com meta de demonstração em 15/12/2026
-- Avalia.AI: em homologação de pagamentos
-- TratoFeito: MVP pronto para homologação
+- CactivIA: Etapa 2 em conclusão, go-live agendado para 15/12/2026
+- Avalia.AI: em produção, em POC com cliente; homologação de pagamentos aprovada
+- TratoFeito: em produção, 4 lojas usando e pagando
+- Vasco365: publicado e em operação
