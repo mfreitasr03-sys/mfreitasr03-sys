@@ -8,7 +8,7 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 **Avalia.AI** — Gestão de reputação e avaliações no Google via WhatsApp para negócios locais. **No ar em produção, em fase de POC com cliente.**
 
-**TratoFeito** — Marketplace automotivo B2B2C: app do comprador + cockpit do lojista + painel da plataforma. **MVP concluído.** (idealizado em maio de 2026 — rascunhos e proposta de negócio; desenvolvimento no GitHub desde novembro de 2026)
+**TratoFeito** — Marketplace automotivo B2B2C: app do comprador + cockpit do lojista + painel da plataforma. **Em produção, com 4 lojas usando e pagando.** (idealizado em maio de 2026 — rascunhos e proposta de negócio; desenvolvimento no GitHub desde novembro de 2026)
 
 **Vasco365** — Portal independente de notícias, vídeos e redes do Vasco da Gama, no ar em vasco365.vercel.app: feed com ingestão a cada 10 minutos, matéria completa e aba de vídeos.
 
@@ -22,5 +22,5 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 - CactivIA: Etapa 2 em conclusão, go-live agendado para 15/12/2026
 - Avalia.AI: em produção, em POC com cliente; homologação de pagamentos aprovada
-- TratoFeito: MVP concluído
+- TratoFeito: em produção, 4 lojas usando e pagando
 - Vasco365: publicado e em operação
