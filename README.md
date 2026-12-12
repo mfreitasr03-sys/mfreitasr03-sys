@@ -4,7 +4,7 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 ## O que estou construindo
 
-**CactivIA** — Revenue Recovery Intelligence: identifica oportunidades paradas no CRM, reconstrói o contexto de cada relacionamento e aborda o lead com agentes de IA, qualificando o interesse. O vendedor assume para converter. **Go-live agendado para 15/12/2026.**
+**CactivIA** — Revenue Recovery Intelligence: identifica oportunidades paradas no CRM, reconstrói o contexto de cada relacionamento e aborda o lead com agentes de IA, qualificando o interesse. O vendedor assume para converter. **Em fase final de preparação para staging e validação operacional.**
 
 **Avalia.AI** — Gestão de reputação e avaliações no Google via WhatsApp para negócios locais. **No ar em produção, em fase de POC com cliente.**
 
@@ -20,9 +20,25 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 
 **Produto e Agile no dia a dia:** Product Discovery · backlog priorizado e roadmap por etapas · Scrum e Kanban (sprint com escopo fechado, entrega demonstrável e retrospectiva com follow-ups) · refinamento e quebra de épicos em histórias · Definition of Done com testes e auditoria antes do merge · gestão de stakeholders e gates de aceite · ferramentas de fluxo e governança: Jira, Trello, Azure DevOps, Adobe Workfront (certificado) e GitHub (Issues, Pull Requests e CI)
 
+## Metodologia de Engenharia e Produto
+
+*Da compreensão do negócio à entrega de soluções tecnológicas.*
+
+Atuo na interseção entre negócio, produto, arquitetura e engenharia. Conduzo cada projeto em sete etapas:
+
+1. **Discovery de Negócio** — conversas com stakeholders e usuários, compreensão do modelo de negócio e definição dos resultados esperados.
+2. **Diagnóstico Sistêmico** — mapeamento de processos, necessidades da operação e da gestão, dependências e limitações dos sistemas existentes.
+3. **Arquitetura e Definição da Solução** — requisitos funcionais e técnicos, escopo, desenho da arquitetura, viabilidade e indicadores de sucesso.
+4. **Desenvolvimento Colaborativo** — decisões técnicas discutidas, agentes de IA no desenvolvimento, acompanhamento da implementação e validação contra os requisitos.
+5. **Auditoria Independente** — duas rodadas de auditoria independente antes do deploy; divergências são comparadas tecnicamente e, quando necessário, uma terceira auditoria desempata.
+6. **Governança e Aprovação** — nenhum merge sem meu aval, com base nas auditorias e nos critérios técnicos; aprovação de merge e autorização de deploy são decisões separadas.
+7. **Validação de Resultado** — verificação da solução contra o problema original, indicadores e oportunidades de evolução.
+
+O detalhamento de cada etapa está em [ENGINEERING_METHOD.md](ENGINEERING_METHOD.md).
+
 ## Em números (2026)
 
-- CactivIA: Etapa 2 em conclusão, go-live agendado para 15/12/2026
-- Avalia.AI: em produção, em POC com cliente; homologação de pagamentos aprovada
+- CactivIA: Etapa 2 em conclusão, em fase final de preparação para staging e validação operacional
+- Avalia.AI: em produção, em POC com cliente; integração de pagamentos com homologação pendente
 - TratoFeito: em produção, 4 lojas usando e pagando
 - Vasco365: publicado e em operação
