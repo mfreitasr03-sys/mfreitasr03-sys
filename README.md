@@ -18,6 +18,8 @@ Construo produtos que recuperam receita de empresas brasileiras — com rigor de
 - Especificação antes de código, testes reais, auditoria independente e PR por etapa
 - Desenvolvimento dirigido por agentes de IA, com revisão humana em cada entrega
 
+**Produto e Agile no dia a dia:** Product Discovery · backlog priorizado e roadmap por etapas · Scrum e Kanban (sprint com escopo fechado, entrega demonstrável e retrospectiva com follow-ups) · refinamento e quebra de épicos em histórias · Definition of Done com testes e auditoria antes do merge · gestão de stakeholders e gates de aceite · ferramentas de fluxo e governança: Jira, Trello, Azure DevOps, Adobe Workfront (certificado) e GitHub (Issues, Pull Requests e CI)
+
 ## Em números (2026)
 
 - CactivIA: Etapa 2 em conclusão, go-live agendado para 15/12/2026
